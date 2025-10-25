@@ -1,0 +1,27 @@
+{
+        "rules": [
+            {
+                "type": "on_write",
+                "channel": 1,
+                "match_hex": "1A 2B 3C",
+                "responses": [
+                    {
+                        "delay_ms": 100,
+                        "protocol": 6,
+                        "data": "2B 3C 4D"
+                    }
+                ]
+            },
+            {
+                "type": "periodic",
+                "channel": 1,
+                "interval_ms": 500,
+                "responses": [
+                    {
+                        "protocol": 6,
+                        "data": "FF EE DD"
+                    }
+                ]
+            }
+        ]
+    }

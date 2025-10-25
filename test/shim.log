@@ -1,0 +1,94 @@
+2025-10-24 14:37:57.464 [shim] log started
+2025-10-24 14:37:57.465 [shim] PassThruOpen called
+2025-10-24 14:37:57.465 [shim] Underlying provider loaded successfully.
+2025-10-24 14:37:57.465 [shim] Configured fake Ioctl: id=0x8001 bytes=010203 status=0
+2025-10-24 14:37:57.465 [shim] Configured fake Ioctl: id=0x9000 bytes=FFEE status=1
+2025-10-24 14:37:57.465 [shim] PassThruOpen -> 0
+2025-10-24 14:37:57.466 [shim] PassThruConnect(DeviceID=1, ProtocolID=6) called
+2025-10-24 14:37:57.467 [shim] PassThruConnect -> 0
+2025-10-24 14:37:57.467 [shim] PassThruWriteMsgs(ChannelID=1, Timeout=1000) called
+2025-10-24 14:37:57.467 [shim] WriteMsgs msg[0] DataSize=3 data=1a 2b 3c
+2025-10-24 14:37:57.468 [shim] PassThruWriteMsgs -> 0, NumMsgs=1
+2025-10-24 14:37:57.679 [shim] PassThruReadMsgs(ChannelID=1, Timeout=1000) called
+2025-10-24 14:37:57.679 [shim] PassThruReadMsgs -> 0, NumMsgs=0
+2025-10-24 14:37:57.686 [shim] PassThruIoctl(ChannelID=1, IoctlID=0x8001) called
+2025-10-24 14:37:57.686 [shim] PassThruIoctl: returning fake response for Ioctl 0x8001 status=0 bytes=3
+2025-10-24 14:37:58.694 [shim] PassThruReadMsgs(ChannelID=1, Timeout=1000) called
+2025-10-24 14:37:58.694 [shim] PassThruReadMsgs -> 0, NumMsgs=0
+2025-10-24 14:37:58.695 [shim] PassThruDisconnect(ChannelID=1) called
+2025-10-24 14:37:58.696 [shim] PassThruDisconnect -> 0
+2025-10-24 14:37:58.696 [shim] PassThruClose(DeviceID=1) called
+2025-10-24 14:37:58.697 [shim] PassThruClose -> 0
+2025-10-24 14:38:41.020 [shim] log started
+2025-10-24 14:38:41.021 [shim] PassThruOpen called
+2025-10-24 14:38:41.022 [shim] Underlying provider loaded successfully.
+2025-10-24 14:38:41.022 [shim] Configured fake Ioctl: id=0x8001 bytes=010203 status=0
+2025-10-24 14:38:41.022 [shim] Configured fake Ioctl: id=0x9000 bytes=FFEE status=1
+2025-10-24 14:38:41.022 [shim] PassThruOpen -> 0
+2025-10-24 14:38:41.023 [shim] PassThruConnect(DeviceID=1, ProtocolID=6) called
+2025-10-24 14:38:41.023 [shim] PassThruConnect -> 0
+2025-10-24 14:38:41.024 [shim] PassThruWriteMsgs(ChannelID=1, Timeout=1000) called
+2025-10-24 14:38:41.024 [shim] WriteMsgs msg[0] DataSize=3 data=1a 2b 3c
+2025-10-24 14:38:41.024 [shim] PassThruWriteMsgs -> 0, NumMsgs=1
+2025-10-24 14:38:41.240 [shim] PassThruReadMsgs(ChannelID=1, Timeout=1000) called
+2025-10-24 14:38:41.241 [shim] PassThruReadMsgs -> 0, NumMsgs=0
+2025-10-24 14:38:41.248 [shim] PassThruIoctl(ChannelID=1, IoctlID=0x8001) called
+2025-10-24 14:38:41.248 [shim] PassThruIoctl: returning fake response for Ioctl 0x8001 status=0 bytes=3
+2025-10-24 14:38:42.267 [shim] PassThruReadMsgs(ChannelID=1, Timeout=1000) called
+2025-10-24 14:38:42.267 [shim] PassThruReadMsgs -> 0, NumMsgs=0
+2025-10-24 14:38:42.272 [shim] PassThruDisconnect(ChannelID=1) called
+2025-10-24 14:38:42.272 [shim] PassThruDisconnect -> 0
+2025-10-24 14:38:42.275 [shim] PassThruClose(DeviceID=1) called
+2025-10-24 14:38:42.275 [shim] PassThruClose -> 0
+2025-10-24 14:39:25.950 [shim] log started
+2025-10-24 14:39:25.951 [shim] PassThruOpen called
+2025-10-24 14:39:25.951 [shim] Underlying provider loaded successfully.
+2025-10-24 14:39:25.951 [shim] Configured fake Ioctl: id=0x8001 bytes=010203 status=0
+2025-10-24 14:39:25.951 [shim] Configured fake Ioctl: id=0x9000 bytes=FFEE status=1
+2025-10-24 14:39:25.951 [shim] Loaded fake rule type=on_write channel=1 responses=1
+2025-10-24 14:39:25.952 [shim] Loaded fake rule type=periodic channel=1 responses=1
+2025-10-24 14:39:25.952 [shim] PassThruOpen -> 0
+2025-10-24 14:39:25.952 [shim] PassThruConnect(DeviceID=1, ProtocolID=6) called
+2025-10-24 14:39:25.952 [shim] PassThruConnect -> 0
+2025-10-24 14:39:25.953 [shim] PassThruWriteMsgs(ChannelID=1, Timeout=1000) called
+2025-10-24 14:39:25.953 [shim] WriteMsgs msg[0] DataSize=3 data=1a 2b 3c
+2025-10-24 14:39:25.953 [shim] PassThruWriteMsgs -> 0, NumMsgs=1
+2025-10-24 14:39:26.064 [shim] Enqueued msg on channel 1 DataSize=3 data=2b 3c 4d
+2025-10-24 14:39:26.165 [shim] PassThruReadMsgs(ChannelID=1, Timeout=1000) called
+2025-10-24 14:39:26.166 [shim] PassThruReadMsgs: returned 1 synthetic msgs
+2025-10-24 14:39:26.169 [shim] PassThruIoctl(ChannelID=1, IoctlID=0x8001) called
+2025-10-24 14:39:26.169 [shim] PassThruIoctl: returning fake response for Ioctl 0x8001 status=0 bytes=3
+2025-10-24 14:39:26.467 [shim] Enqueued msg on channel 1 DataSize=3 data=ff ee dd
+2025-10-24 14:39:26.967 [shim] Enqueued msg on channel 1 DataSize=3 data=ff ee dd
+2025-10-24 14:39:27.167 [shim] PassThruReadMsgs(ChannelID=1, Timeout=1000) called
+2025-10-24 14:39:27.168 [shim] PassThruReadMsgs: returned 2 synthetic msgs
+2025-10-24 14:39:27.183 [shim] PassThruDisconnect(ChannelID=1) called
+2025-10-24 14:39:27.184 [shim] PassThruDisconnect -> 0
+2025-10-24 14:39:27.185 [shim] PassThruClose(DeviceID=1) called
+2025-10-24 14:39:27.185 [shim] PassThruClose -> 0
+2025-10-24 14:41:16.687 [shim] log started
+2025-10-24 14:41:16.688 [shim] PassThruOpen called
+2025-10-24 14:41:16.688 [shim] Underlying provider loaded successfully.
+2025-10-24 14:41:16.688 [shim] Configured fake Ioctl: id=0x8001 bytes=010203 status=0
+2025-10-24 14:41:16.688 [shim] Configured fake Ioctl: id=0x9000 bytes=FFEE status=1
+2025-10-24 14:41:16.689 [shim] Loaded fake rule type=on_write channel=1 responses=1
+2025-10-24 14:41:16.689 [shim] Loaded fake rule type=periodic channel=1 responses=1
+2025-10-24 14:41:16.689 [shim] PassThruOpen -> 0
+2025-10-24 14:41:16.689 [shim] PassThruConnect(DeviceID=1, ProtocolID=6) called
+2025-10-24 14:41:16.689 [shim] PassThruConnect -> 0
+2025-10-24 14:41:16.690 [shim] PassThruWriteMsgs(ChannelID=1, Timeout=1000) called
+2025-10-24 14:41:16.690 [shim] WriteMsgs msg[0] DataSize=3 data=1a 2b 3c
+2025-10-24 14:41:16.691 [shim] PassThruWriteMsgs -> 0, NumMsgs=1
+2025-10-24 14:41:16.800 [shim] Enqueued msg on channel 1 DataSize=3 data=2b 3c 4d
+2025-10-24 14:41:16.900 [shim] PassThruReadMsgs(ChannelID=1, Timeout=1000) called
+2025-10-24 14:41:16.900 [shim] PassThruReadMsgs: returned 1 synthetic msgs
+2025-10-24 14:41:16.916 [shim] PassThruIoctl(ChannelID=1, IoctlID=0x8001) called
+2025-10-24 14:41:16.917 [shim] PassThruIoctl: returning fake response for Ioctl 0x8001 status=0 bytes=3
+2025-10-24 14:41:17.202 [shim] Enqueued msg on channel 1 DataSize=3 data=ff ee dd
+2025-10-24 14:41:17.714 [shim] Enqueued msg on channel 1 DataSize=3 data=ff ee dd
+2025-10-24 14:41:17.932 [shim] PassThruReadMsgs(ChannelID=1, Timeout=1000) called
+2025-10-24 14:41:17.933 [shim] PassThruReadMsgs: returned 2 synthetic msgs
+2025-10-24 14:41:17.946 [shim] PassThruDisconnect(ChannelID=1) called
+2025-10-24 14:41:17.946 [shim] PassThruDisconnect -> 0
+2025-10-24 14:41:17.947 [shim] PassThruClose(DeviceID=1) called
+2025-10-24 14:41:17.948 [shim] PassThruClose -> 0

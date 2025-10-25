@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/workspace/j2534-shim/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

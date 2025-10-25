@@ -1,0 +1,3 @@
+C:/workspace/j2534-shim/build/CMakeFiles/j2534_shim.dir
+C:/workspace/j2534-shim/build/CMakeFiles/edit_cache.dir
+C:/workspace/j2534-shim/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,29 @@
+{
+  "rules": [
+    {
+      "type": "on_write",
+      "channel": 1,
+      "match_hex": "7E 02 01",
+      "responses": [
+        {
+          "delay_ms": 100,
+          "protocol": 6,
+          "rxstatus": 0,
+          "txflags": 0,
+          "data": "02 10 01"
+        }
+      ]
+    },
+    {
+      "type": "periodic",
+      "channel": 1,
+      "interval_ms": 2000,
+      "responses": [
+        {
+          "protocol": 6,
+          "data": "55 AA"
+        }
+      ]
+    }
+  ]
+}
